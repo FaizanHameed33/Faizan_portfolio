@@ -30,14 +30,13 @@ const config: Config = {
         },
       },
       fontFamily: {
-        heading: ["var(--font-jetbrains-mono)", "monospace"],
-        mono: ["var(--font-jetbrains-mono)", "monospace"],
+        heading: ["var(--font-space-grotesk)", "sans-serif"],
         body: ["var(--font-inter)", "sans-serif"],
+        mono: ["var(--font-jetbrains-mono)", "monospace"],
       },
       animation: {
         "fade-in": "fadeIn 0.6s ease-out forwards",
         "slide-up": "slideUp 0.6s ease-out forwards",
-        blink: "blink 1s step-end infinite",
         "pulse-ring": "pulseRing 1.8s infinite",
       },
       keyframes: {
@@ -48,9 +47,6 @@ const config: Config = {
         slideUp: {
           "0%": { opacity: "0", transform: "translateY(24px)" },
           "100%": { opacity: "1", transform: "translateY(0)" },
-        },
-        blink: {
-          "50%": { opacity: "0" },
         },
         pulseRing: {
           "0%": { boxShadow: "0 0 0 0 rgba(79,227,193,0.55)" },

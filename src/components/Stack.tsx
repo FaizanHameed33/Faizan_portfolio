@@ -5,47 +5,40 @@ export default function Stack() {
   return (
     <section
       id="stack"
-      className="section-padding"
+      className="section-padding border-t border-border bg-muted/30"
       aria-labelledby="stack-heading"
-      style={{ scrollMarginTop: "48px" }}
     >
       <div className="container-max">
         <AnimatedSection>
-          <h2 id="stack-heading" className="section-title">
-            Tech stack <span>/stack</span>
+          <p className="eyebrow mb-3">Tech Stack</p>
+          <h2
+            id="stack-heading"
+            className="font-heading text-3xl font-bold tracking-tight text-foreground md:text-4xl"
+          >
+            Tools I build with
           </h2>
-
-          <div className="file-panel">
-            <div className="file-head">
-              <span className="fname">
-                <span className="sq" />
-                stack.json
-              </span>
-              <span>{skillCategories.length} categories</span>
-            </div>
-            <div className="file-body">
-              <span className="stack-punc">{"{"}</span>
-              <div className="stack-grid">
-                {skillCategories.map((category) => (
-                  <div key={category.title} className="stack-group">
-                    <div className="key">
-                      &quot;{category.title.toLowerCase()}&quot;:{" "}
-                      <span className="stack-punc">[</span>
-                    </div>
-                    <div className="stack-items">
-                      {category.skills.map((skill) => (
-                        <span key={skill} className="stack-item">
-                          {skill}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-                ))}
-              </div>
-              <span className="stack-punc">{"}"}</span>
-            </div>
-          </div>
         </AnimatedSection>
+
+        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {skillCategories.map((category, index) => (
+            <AnimatedSection key={category.title} delay={index * 0.08}>
+              <div className="h-full rounded-2xl border border-border bg-card p-6">
+                <h3 className="font-mono text-xs font-semibold uppercase tracking-wider text-amber">
+                  {category.title}
+                </h3>
+                <ul className="mt-5 flex flex-wrap gap-2" role="list">
+                  {category.skills.map((skill) => (
+                    <li key={skill}>
+                      <span className="inline-block rounded-full border border-border bg-muted px-3 py-1.5 text-sm text-foreground transition-colors hover:border-accent/40 hover:text-accent">
+                        {skill}
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </AnimatedSection>
+          ))}
+        </div>
       </div>
     </section>
   );

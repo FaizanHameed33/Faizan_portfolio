@@ -6,37 +6,22 @@ export type SkillCategory = {
 export const skillCategories: SkillCategory[] = [
   {
     title: "Frontend",
-    skills: [
-      "React",
-      "Next.js",
-      "TypeScript",
-      "Tailwind CSS",
-      "HTML5",
-      "CSS3",
-      "Framer Motion",
-    ],
+    skills: ["React.js", "JavaScript (ES6+)", "HTML5", "CSS3"],
   },
   {
     title: "Backend",
-    skills: [
-      "Node.js",
-      "Express",
-      "REST APIs",
-      "PostgreSQL",
-      "MongoDB",
-      "Authentication",
-    ],
+    skills: ["Node.js", "Express.js", "REST APIs"],
+  },
+  {
+    title: "Database",
+    skills: ["MongoDB", "Mongoose"],
+  },
+  {
+    title: "Mobile",
+    skills: ["React Native"],
   },
   {
     title: "Tools",
-    skills: [
-      "Git",
-      "GitHub",
-      "Figma",
-      "Vercel",
-      "Docker",
-      "VS Code",
-      "Postman",
-    ],
+    skills: ["Git & GitHub", "Postman", "VS Code", "npm"],
   },
 ];
