@@ -1,22 +1,22 @@
 import About from "@/components/About";
-import Callout from "@/components/Callout";
 import Contact from "@/components/Contact";
+import Experience from "@/components/Experience";
 import Footer from "@/components/Footer";
 import Hero from "@/components/Hero";
-import Navbar from "@/components/Navbar";
 import Projects from "@/components/Projects";
-import Skills from "@/components/Skills";
+import Stack from "@/components/Stack";
+import TabBar from "@/components/TabBar";
 
 export default function Home() {
   return (
     <>
-      <Navbar />
+      <TabBar />
       <main>
         <Hero />
         <About />
-        <Skills />
+        <Stack />
+        <Experience />
         <Projects />
-        <Callout />
         <Contact />
       </main>
       <Footer />

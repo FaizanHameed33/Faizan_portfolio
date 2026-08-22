@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
-import { ThemeProvider } from "@/components/ThemeProvider";
+import { Inter, JetBrains_Mono } from "next/font/google";
 import { siteConfig } from "@/data/site";
 import "./globals.css";
 
-const spaceGrotesk = Space_Grotesk({
+const jetbrainsMono = JetBrains_Mono({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-jetbrains-mono",
   display: "swap",
 });
 
@@ -55,11 +55,11 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en">
       <body
-        className={`${spaceGrotesk.variable} ${inter.variable} font-body antialiased`}
+        className={`${jetbrainsMono.variable} ${inter.variable} font-body antialiased`}
       >
-        <ThemeProvider>{children}</ThemeProvider>
+        {children}
       </body>
     </html>
   );

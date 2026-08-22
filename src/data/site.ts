@@ -1,16 +1,24 @@
 export const siteConfig = {
-  name: "Your Name",
-  title: "Full-Stack Developer",
+  name: "Faizan Hameed",
+  handle: "faizan-hameed",
+  title: "Full-Stack Software Engineer",
+  role: "Full-Stack Software Engineer · MERN",
   description:
-    "Full-stack developer specializing in modern web applications, freelance web design, and client-focused digital solutions.",
+    "Faizan Hameed — Full-Stack Software Engineer (MERN) and freelance web & mobile developer. Available for freelance projects.",
+  tagline:
+    "Building web & mobile products end-to-end — currently shipping for a US-based team, open for freelance work on the side.",
+  location: "Remote · available worldwide",
+  status: "available for freelance",
   email: "hello@example.com",
   github: "https://github.com",
   linkedin: "https://linkedin.com",
   resumeUrl: "/resume.pdf",
   navLinks: [
-    { label: "About", href: "#about" },
-    { label: "Skills", href: "#skills" },
-    { label: "Projects", href: "#projects" },
-    { label: "Contact", href: "#contact" },
+    { id: "hero", label: "whoami", href: "#hero" },
+    { id: "about", label: "about.tsx", href: "#about" },
+    { id: "stack", label: "stack.json", href: "#stack" },
+    { id: "experience", label: "experience.log", href: "#experience" },
+    { id: "projects", label: "projects/", href: "#projects" },
+    { id: "contact", label: "contact.sh", href: "#contact" },
   ],
 } as const;
